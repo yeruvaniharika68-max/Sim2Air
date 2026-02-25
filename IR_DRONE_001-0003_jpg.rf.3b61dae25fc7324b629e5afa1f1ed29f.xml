@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>IR_DRONE_001-0003_jpg.rf.3b61dae25fc7324b629e5afa1f1ed29f.jpg</filename>
+	<path>IR_DRONE_001-0003_jpg.rf.3b61dae25fc7324b629e5afa1f1ed29f.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>0</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>183</xmin>
+			<xmax>198</xmax>
+			<ymin>30</ymin>
+			<ymax>56</ymax>
+		</bndbox>
+	</object>
+</annotation>
